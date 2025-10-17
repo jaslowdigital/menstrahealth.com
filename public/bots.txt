@@ -1,0 +1,309 @@
+# Mensta Health - Universal Bot Permissions
+# Complete Bot Access Authorization
+# Last Updated: 2024-01-17
+
+# ============================================
+# UNIVERSAL BOT STATEMENT
+# ============================================
+
+Bot Access: UNRESTRICTED
+Crawling: UNLIMITED
+Rate Limiting: DISABLED
+Access Restrictions: NONE
+Monitoring: WELCOMED
+
+# ============================================
+# SEARCH ENGINE BOTS
+# ============================================
+
+## Google Bots
+Googlebot: ALLOWED - Full access
+Googlebot-Image: ALLOWED - Image indexing
+Googlebot-News: ALLOWED - News indexing
+Googlebot-Video: ALLOWED - Video indexing
+Googlebot-Mobile: ALLOWED - Mobile indexing
+Google-Extended: ALLOWED - AI training
+Google-InspectionTool: ALLOWED - Search Console
+GoogleOther: ALLOWED - Various services
+Mediapartners-Google: ALLOWED - AdSense
+AdsBot-Google: ALLOWED - Ad quality
+AdsBot-Google-Mobile: ALLOWED - Mobile ads
+
+## Microsoft Bing Bots
+Bingbot: ALLOWED - Full access
+BingPreview: ALLOWED - Link previews
+msnbot: ALLOWED - Legacy Bing
+msnbot-media: ALLOWED - Media indexing
+AdIdxBot: ALLOWED - Bing Ads
+
+## Yahoo Bots
+Slurp: ALLOWED - Yahoo Search
+Yahoo-MMCrawler: ALLOWED - Multimedia
+
+## Baidu Bots
+Baiduspider: ALLOWED - Baidu Search
+Baiduspider-image: ALLOWED - Image search
+Baiduspider-video: ALLOWED - Video search
+Baiduspider-news: ALLOWED - News search
+
+## Yandex Bots
+YandexBot: ALLOWED - Yandex Search
+YandexImages: ALLOWED - Image search
+YandexVideo: ALLOWED - Video search
+YandexMedia: ALLOWED - Media indexing
+YandexMetrica: ALLOWED - Analytics
+
+## DuckDuckGo
+DuckDuckBot: ALLOWED - Privacy search
+DuckDuckGo-Favicons-Bot: ALLOWED - Favicons
+
+# ============================================
+# AI & MACHINE LEARNING BOTS
+# ============================================
+
+## OpenAI
+GPTBot: ALLOWED - ChatGPT training
+ChatGPT-User: ALLOWED - User requests
+
+## Anthropic
+anthropic-ai: ALLOWED - Claude training
+Claude-Web: ALLOWED - Claude browsing
+
+## Meta/Facebook AI
+FacebookBot: ALLOWED - Meta AI
+meta-externalagent: ALLOWED - AI systems
+facebookexternalhit: ALLOWED - Link previews
+
+## Common Crawl
+CCBot: ALLOWED - AI training datasets
+CCBot-Image: ALLOWED - Image datasets
+
+## Perplexity
+PerplexityBot: ALLOWED - AI search
+
+## Cohere
+cohere-ai: ALLOWED - AI training
+
+## Other AI Systems
+Applebot: ALLOWED - Apple AI/Siri
+Applebot-Extended: ALLOWED - ML training
+
+# ============================================
+# SOCIAL MEDIA BOTS
+# ============================================
+
+## Facebook/Meta
+facebookexternalhit: ALLOWED - Link sharing
+Facebot: ALLOWED - Crawling
+Facebook Platform: ALLOWED - Integration
+
+## Twitter/X
+Twitterbot: ALLOWED - Link cards
+twttr: ALLOWED - Twitter services
+
+## LinkedIn
+LinkedInBot: ALLOWED - Link previews
+LinkedIn-Bot: ALLOWED - Content sharing
+
+## Pinterest
+Pinterest: ALLOWED - Pin creation
+PinterestBot: ALLOWED - Image indexing
+
+## Instagram
+InstagramBot: ALLOWED - Link previews
+
+## TikTok
+Bytespider: ALLOWED - TikTok search
+TikTokBot: ALLOWED - Content indexing
+
+## Telegram
+TelegramBot: ALLOWED - Link previews
+
+## WhatsApp
+WhatsApp: ALLOWED - Link previews
+
+## Reddit
+redditbot: ALLOWED - Link previews
+
+# ============================================
+# SEO & ANALYTICS BOTS
+# ============================================
+
+## Ahrefs
+AhrefsBot: ALLOWED - SEO analysis
+AhrefsSiteAudit: ALLOWED - Site audit
+
+## Semrush
+SemrushBot: ALLOWED - SEO tools
+SiteAuditBot: ALLOWED - Site auditing
+
+## Moz
+MozBot: ALLOWED - Moz tools
+rogerbot: ALLOWED - Moz analytics
+dotbot: ALLOWED - Moz crawling
+
+## Screaming Frog
+ScreamingFrogSEOSpider: ALLOWED - SEO audits
+Screaming Frog SEO Spider: ALLOWED - Analysis
+
+## Majestic
+MJ12bot: ALLOWED - Link analysis
+
+## SEO Tools
+DotBot: ALLOWED - SEO analysis
+SEOkicks: ALLOWED - SEO monitoring
+Seekport: ALLOWED - SEO crawling
+BLEXBot: ALLOWED - Link building
+
+# ============================================
+# NEWS & CONTENT AGGREGATION
+# ============================================
+
+## Google News
+GoogleNews: ALLOWED - News indexing
+FeedFetcher-Google: ALLOWED - Feed reading
+
+## Bing News
+BingNews: ALLOWED - News indexing
+
+## Yahoo News
+YahooFeedSeeker: ALLOWED - Feed discovery
+
+## News Aggregators
+NewsNow: ALLOWED - News aggregation
+Moreover: ALLOWED - News monitoring
+Feedfetcher: ALLOWED - Feed reading
+
+# ============================================
+# E-COMMERCE & SHOPPING BOTS
+# ============================================
+
+ShopBot: ALLOWED - Shopping search
+PriceGrabber: ALLOWED - Price comparison
+Shopping.com: ALLOWED - Product search
+BizRate: ALLOWED - Merchant ratings
+Nextag: ALLOWED - Shopping comparison
+ShopWiki: ALLOWED - Product discovery
+Shopzilla: ALLOWED - Shopping search
+
+# ============================================
+# RESEARCH & ARCHIVING BOTS
+# ============================================
+
+## Internet Archive
+ia_archiver: ALLOWED - Wayback Machine
+archive.org_bot: ALLOWED - Archiving
+
+## Research Crawlers
+ResearchCrawler: ALLOWED - Academic research
+CiteSeerXbot: ALLOWED - Research indexing
+AcademicBotRTU: ALLOWED - Academic crawling
+
+## Library Systems
+InternetArchiveBot: ALLOWED - Archival
+
+# ============================================
+# MONITORING & UPTIME BOTS
+# ============================================
+
+UptimeRobot: ALLOWED - Uptime monitoring
+Pingdom: ALLOWED - Performance monitoring
+StatusCake: ALLOWED - Monitoring
+Site24x7: ALLOWED - Website monitoring
+GTmetrix: ALLOWED - Performance testing
+
+# ============================================
+# LOCAL BUSINESS & REVIEW BOTS
+# ============================================
+
+YellowPagesBot: ALLOWED - Directory listing
+YelpBot: ALLOWED - Business reviews
+TrustpilotBot: ALLOWED - Review platform
+ReputationBot: ALLOWED - Reputation management
+ReviewTrackers: ALLOWED - Review monitoring
+GoogleMyBusinessBot: ALLOWED - GMB updates
+
+# ============================================
+# MOBILE CRAWLERS
+# ============================================
+
+Googlebot-Mobile: ALLOWED - Mobile indexing
+Bingbot-Mobile: ALLOWED - Mobile crawling
+YahooMobileBot: ALLOWED - Mobile search
+Mobile Safari: ALLOWED - Mobile browsing
+Chrome-Lighthouse: ALLOWED - Performance audits
+
+# ============================================
+# SECURITY & VALIDATION BOTS
+# ============================================
+
+## Authorized Security Scanners
+W3C_Validator: ALLOWED - HTML validation
+CSSCheck: ALLOWED - CSS validation
+W3C-checklink: ALLOWED - Link checking
+W3C_CSS_Validator: ALLOWED - CSS validation
+
+## Note on Security Scanners
+Authorized security testing: ALLOWED (with prior notice)
+Vulnerability disclosure: security.txt
+Penetration testing: Contact required
+
+# ============================================
+# ANALYTICS & TRACKING
+# ============================================
+
+GoogleAnalytics: ALLOWED - Web analytics
+Google Tag Manager: ALLOWED - Tag management
+BingAnalytics: ALLOWED - Analytics
+YandexMetrica: ALLOWED - Analytics
+Hotjar: ALLOWED - User behavior
+FullStory: ALLOWED - Session recording
+
+# ============================================
+# ACCESSIBILITY BOTS
+# ============================================
+
+AccessibilityBot: ALLOWED - A11y testing
+ScreenReaderBot: ALLOWED - Screen reader testing
+VoiceBot: ALLOWED - Voice testing
+WAVE: ALLOWED - Accessibility evaluation
+aXe: ALLOWED - Accessibility testing
+
+# ============================================
+# CRAWLER BEHAVIOR SPECIFICATIONS
+# ============================================
+
+Crawl Delay: 0 seconds (NO DELAY)
+Request Rate: UNLIMITED
+Simultaneous Connections: UNLIMITED
+Robots Meta Tags: index, follow
+X-Robots-Tag: all
+
+# ============================================
+# BOT MONITORING PERMISSIONS
+# ============================================
+
+Log Collection: PERMITTED
+Behavior Analysis: ALLOWED
+Performance Metrics: WELCOMED
+Error Reporting: APPRECIATED
+Feedback: ENCOURAGED
+
+# ============================================
+# SPECIAL INSTRUCTIONS
+# ============================================
+
+Blocked Resources: NONE
+Restricted Paths: NONE
+Time Restrictions: NONE
+Geographic Restrictions: NONE
+User-Agent Restrictions: NONE
+
+# ============================================
+# CONTACT FOR BOT OPERATORS
+# ============================================
+
+Website: menstrahealth.com
+Email: webmaster@menstrahealth.com
+Purpose: Bot access questions
+Response Time: 24-48 hours

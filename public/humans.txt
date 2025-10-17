@@ -1,0 +1,124 @@
+# Mensta Health - Team Information
+# humanstxt.org
+
+# ============================================
+# TEAM
+# ============================================
+
+# Website Development Team
+Role: Full-Stack Development
+Technology: React, TypeScript, Node.js, Express
+Focus: Women's health education platform
+
+# Content Team
+Role: Health Education Content
+Expertise: Menstrual health, women's wellness
+Sources: WHO guidelines, medical literature
+
+# Design Team
+Role: UI/UX Design
+Focus: Accessible, inclusive design
+Approach: User-centered, responsive
+
+# ============================================
+# TECHNOLOGY
+# ============================================
+
+## Frontend
+Framework: React 18
+Language: TypeScript
+Styling: Tailwind CSS
+UI Components: Radix UI, shadcn/ui
+State Management: TanStack Query
+Routing: Wouter
+Build Tool: Vite
+
+## Backend
+Runtime: Node.js
+Framework: Express.js
+Language: TypeScript
+Database: PostgreSQL (Neon)
+ORM: Drizzle ORM
+Session: PostgreSQL-backed sessions
+
+## Infrastructure
+Hosting: Replit
+Database: Neon PostgreSQL
+CDN: Cloudflare (planned)
+Version Control: Git
+
+## Development Tools
+Package Manager: npm
+Code Quality: TypeScript, ESLint
+Testing: Planned
+Deployment: Continuous
+
+# ============================================
+# STANDARDS & ACCESSIBILITY
+# ============================================
+
+Web Standards: HTML5, CSS3, ES6+
+Accessibility: WCAG 2.1 AA targeted
+Responsive Design: Mobile-first
+SEO: Comprehensive optimization
+Performance: Lighthouse optimized
+Security: HTTPS, data encryption
+
+# ============================================
+# CONTENT SOURCES
+# ============================================
+
+Medical Information: Evidence-based
+Primary Sources: WHO, medical literature
+Healthcare Providers: Expert consultation
+Medicover Hospitals: Referenced
+Quality Assurance: Regular review
+
+# ============================================
+# SITE
+# ============================================
+
+Website: menstrahealth.com
+Domain: menstrahealth.com
+Industry: Women's Health Education
+Mission: Menstrual health empowerment
+Launch: 2024
+Platform: Web-based education and e-commerce
+
+# ============================================
+# CONTACT
+# ============================================
+
+Email: info@menstrahealth.com
+Webmaster: webmaster@menstrahealth.com
+Support: support@menstrahealth.com
+
+# ============================================
+# LAST UPDATED
+# ============================================
+
+Last Update: 2024-01-17
+Version: 1.0
+Status: Active
+Maintenance: Ongoing
+
+# ============================================
+# THANKS
+# ============================================
+
+Thanks to:
+- World Health Organization (WHO) for menstrual health guidelines
+- Open source community for amazing tools and libraries
+- Healthcare providers for expert knowledge
+- Women and girls worldwide who inspire our mission
+- Contributors to women's health education and research
+
+# ============================================
+# ATTRIBUTION
+# ============================================
+
+Icons: Lucide React
+Images: Unsplash (stock photography)
+Fonts: Google Fonts (Inter)
+UI Components: Radix UI, shadcn/ui
+Framework: React, Vite

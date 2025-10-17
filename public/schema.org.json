@@ -1,0 +1,158 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://menstrahealth.com/#organization",
+      "name": "Mensta Health",
+      "url": "https://menstrahealth.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://menstrahealth.com/logo.png",
+        "width": 512,
+        "height": 512
+      },
+      "description": "Empowering women through comprehensive menstrual health education and resources. Breaking stigmas, promoting wellness, and ensuring every woman has access to menstrual hygiene knowledge and products.",
+      "foundingDate": "2024",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "Customer Service",
+        "email": "info@menstrahealth.com",
+        "availableLanguage": "English"
+      },
+      "sameAs": [
+        "https://facebook.com/menstahealth",
+        "https://twitter.com/menstahealth",
+        "https://instagram.com/menstahealth"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://menstrahealth.com/#website",
+      "url": "https://menstrahealth.com",
+      "name": "Mensta Health",
+      "description": "Comprehensive menstrual health resources, education, and support",
+      "publisher": {
+        "@id": "https://menstrahealth.com/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://menstrahealth.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://menstrahealth.com/#webpage",
+      "url": "https://menstrahealth.com",
+      "name": "Mensta Health - Empowering Women's Menstrual Health & Hygiene",
+      "isPartOf": {
+        "@id": "https://menstrahealth.com/#website"
+      },
+      "about": {
+        "@id": "https://menstrahealth.com/#organization"
+      },
+      "description": "Comprehensive menstrual health resources, education, and support. Breaking stigmas, promoting wellness, and ensuring every woman has access to menstrual hygiene knowledge and products."
+    },
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://menstrahealth.com/#practices",
+      "url": "https://menstrahealth.com/#practices",
+      "name": "Key Practices for Menstrual Hygiene",
+      "isPartOf": {
+        "@id": "https://menstrahealth.com/#website"
+      },
+      "about": {
+        "@type": "MedicalCondition",
+        "name": "Menstrual Hygiene"
+      },
+      "specialty": "Women's Health",
+      "audience": {
+        "@type": "MedicalAudience",
+        "audienceType": "Women and Girls"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "Organic Cotton Menstrual Pads",
+      "description": "Ultra-soft, breathable organic cotton pads for comfortable protection. Biodegradable and chemical-free for sensitive skin.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Mensta Health Recommended"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "24.99",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://menstrahealth.com/products"
+      },
+      "image": "https://images.unsplash.com/photo-1585345788224-c7da49df3795",
+      "category": "Menstrual Products"
+    },
+    {
+      "@type": "Product",
+      "name": "Menstrual Cup - Size A",
+      "description": "Medical-grade silicone menstrual cup providing up to 12 hours of comfortable protection. Eco-friendly and cost-effective.",
+      "brand": {
+        "@type": "Brand",
+        "name": "Mensta Health Recommended"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "34.99",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://menstrahealth.com/products"
+      },
+      "image": "https://images.unsplash.com/photo-1576671081837-49000212a370",
+      "category": "Menstrual Products"
+    },
+    {
+      "@type": "DigitalDocument",
+      "name": "Complete Menstrual Health Guide",
+      "description": "Comprehensive 50-page guide covering everything from menstrual cycle basics to managing symptoms and choosing the right products.",
+      "author": {
+        "@id": "https://menstrahealth.com/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "19.99",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://menstrahealth.com/products"
+      },
+      "fileFormat": "application/pdf",
+      "category": "Health Guides"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How often should I change menstrual products?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You should change menstrual products every 4-8 hours to prevent infections and irritation. Tampons should be changed every 4-6 hours, pads every 4-8 hours depending on flow, and menstrual cups can be worn for up to 12 hours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is period poverty?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Period poverty is the lack of access to affordable menstrual products, clean water, and safe sanitation facilities. It affects many women and girls globally, leading to missed school, work, and increased health risks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the health risks of poor menstrual hygiene?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Poor menstrual hygiene can lead to urinary tract infections, reproductive tract infections, skin irritation, rashes, and long-term issues like increased risk of cervical cancer. It can also cause psychological impacts including anxiety, stress, and shame."
+          }
+        }
+      ]
+    }
+  ]
+}

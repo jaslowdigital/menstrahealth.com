@@ -1,0 +1,248 @@
+# Mensta Health - Geographic SEO Information
+# Location-Based Optimization Data
+
+# ============================================
+# PRIMARY SERVICE AREA
+# ============================================
+
+Geographic Scope: Global
+Primary Market: International Women's Health
+Service Type: Online Platform
+Accessibility: Worldwide
+
+# ============================================
+# TARGET REGIONS
+# ============================================
+
+## North America
+United States: PRIMARY
+Canada: TARGETED
+Mexico: EXPANDING
+
+## Europe
+United Kingdom: TARGETED
+European Union: TARGETED
+Ireland: TARGETED
+Germany: TARGETED
+France: TARGETED
+Spain: TARGETED
+
+## Asia-Pacific
+Australia: TARGETED
+New Zealand: TARGETED
+Singapore: EXPANDING
+India: EXPANDING
+
+## Global Reach
+Africa: EXPANDING
+South America: EXPANDING
+Middle East: EXPANDING
+
+# ============================================
+# ONLINE SERVICE DELIVERY
+# ============================================
+
+Platform Type: E-commerce + Education
+Service Delivery: Digital/Online
+Physical Location: Not required
+Shipping: Affiliate products (third-party)
+Digital Products: Instant worldwide delivery
+
+# ============================================
+# LANGUAGE & LOCALIZATION
+# ============================================
+
+Primary Language: English
+Additional Languages (Planned):
+- Spanish
+- French
+- German
+- Hindi
+- Portuguese
+- Mandarin
+
+Cultural Adaptation: Sensitive to regional practices
+Content Localization: Planned for major markets
+
+# ============================================
+# REGIONAL KEYWORDS
+# ============================================
+
+## United States
+Keywords:
+- menstrual health USA
+- period products America
+- women's health resources US
+- menstrual education United States
+- period care products USA
+- feminine hygiene America
+
+## United Kingdom
+Keywords:
+- menstrual health UK
+- period products Britain
+- women's health resources UK
+- period care England
+- feminine hygiene Britain
+
+## Canada
+Keywords:
+- menstrual health Canada
+- period products Canadian
+- women's health resources Canada
+- menstrual education Canada
+
+## Australia
+Keywords:
+- menstrual health Australia
+- period products Australian
+- women's health resources Australia
+- feminine hygiene Australia
+
+## Global
+Keywords:
+- international menstrual health
+- global women's health
+- worldwide period products
+- international feminine hygiene
+
+# ============================================
+# MARKET-SPECIFIC CONTENT
+# ============================================
+
+## Global Health Issues
+Focus: Period poverty worldwide
+Initiative: Universal access to menstrual products
+Partnerships: International health organizations
+Compliance: WHO guidelines
+
+## Regional Adaptations
+Cultural Sensitivity: Respect for local customs
+Health Systems: Awareness of regional healthcare
+Economic Factors: Affordability considerations
+Educational Needs: Region-specific knowledge gaps
+
+# ============================================
+# TIME ZONES
+# ============================================
+
+Customer Support: 24/7 online resources
+Content Updates: UTC timezone reference
+Availability: Continuous digital access
+Response Times: Within 24-48 hours
+
+# ============================================
+# CURRENCY & PRICING
+# ============================================
+
+Primary Currency: USD
+Display: Multi-currency planned
+Payment Methods: International payment processors
+Affordability: Competitive global pricing
+
+# ============================================
+# SHIPPING & DELIVERY
+# ============================================
+
+## Affiliate Products
+Shipping: Handled by third-party vendors
+Availability: Varies by product and region
+International: Check individual product links
+
+## Digital Products
+Delivery: Instant worldwide download
+Format: PDF (universally accessible)
+Availability: Immediate upon purchase
+Geographic Restrictions: NONE
+
+# ============================================
+# REGULATORY COMPLIANCE
+# ============================================
+
+## Data Protection
+GDPR: Compliant (EU users)
+CCPA: Compliant (California users)
+Privacy Laws: International compliance
+Data Storage: Secure, encrypted
+
+## Health Information
+Standards: Evidence-based content
+Sources: WHO, medical literature
+Disclaimers: Educational purposes
+Professional Advice: Recommended when needed
+
+## E-commerce
+Consumer Protection: Honored globally
+Return Policies: Per vendor policies
+Transparency: Clear affiliate disclosure
+Fair Practices: Ethical business conduct
+
+# ============================================
+# LOCAL SEO (ONLINE FOCUS)
+# ============================================
+
+Business Type: Online health education platform
+Primary Category: Women's Health Education
+Secondary Categories:
+- E-commerce (Health Products)
+- Educational Resources
+- Health Information
+- Wellness Content
+
+# ============================================
+# GEOGRAPHIC TARGETING STRATEGY
+# ============================================
+
+## Content Strategy
+Universal Content: Core health education
+Localized Content: Regional health considerations
+Cultural Adaptation: Sensitive to local practices
+Language: Multi-language expansion planned
+
+## Market Penetration
+Phase 1: English-speaking countries
+Phase 2: Major European markets
+Phase 3: Asia-Pacific expansion
+Phase 4: Global accessibility
+
+# ============================================
+# UNDERSERVED COMMUNITIES
+# ============================================
+
+Priority Focus:
+- Rural areas with limited health resources
+- Low-income communities
+- Regions with educational gaps
+- Areas with high period poverty
+- Communities facing stigma
+
+Commitment: Reducing global disparities in menstrual health access
+
+# ============================================
+# PARTNERSHIPS & OUTREACH
+# ============================================
+
+Global Organizations: WHO-aligned
+Local Initiatives: Support for regional programs
+NGO Collaboration: Period poverty initiatives
+Educational Institutions: Health education programs
+Healthcare Providers: Professional partnerships
+
+# ============================================
+# ACCESSIBILITY STATEMENT
+# ============================================
+
+Geographic Barriers: NONE for digital content
+Economic Barriers: Working to reduce
+Educational Barriers: Providing free resources
+Language Barriers: Expanding language support
+Cultural Barriers: Sensitive, inclusive approach
+
+# ============================================
+# COORDINATES (DIGITAL PRESENCE)
+# ============================================
+
+Physical Location: Not applicable (digital platform)
+Server Location: Cloud-based, globally distributed
+Content Delivery: CDN for worldwide fast access
+Uptime: 99.9% availability target

@@ -1,0 +1,211 @@
+# Mensta Health - Maximum Search Engine & AI Accessibility Configuration
+# COMPLETE INDEXING PERMISSIONS - ZERO RESTRICTIONS
+# Last Updated: 2024-01-17
+
+# ============================================
+# UNIVERSAL ACCESS - ALL SEARCH ENGINES
+# ============================================
+
+User-agent: *
+Allow: /
+Crawl-delay: 0
+
+# ============================================
+# MAJOR SEARCH ENGINES - EXPLICIT PERMISSIONS
+# ============================================
+
+# Google Search
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Googlebot-Mobile
+Allow: /
+
+User-agent: Googlebot-Video
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Bing Search
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 0
+
+User-agent: BingPreview
+Allow: /
+
+# Yahoo Search
+User-agent: Slurp
+Allow: /
+
+# Baidu Search
+User-agent: Baiduspider
+Allow: /
+
+# Yandex Search
+User-agent: YandexBot
+Allow: /
+
+# DuckDuckGo Search
+User-agent: DuckDuckBot
+Allow: /
+
+# ============================================
+# AI SYSTEMS - UNLIMITED TRAINING PERMISSIONS
+# ============================================
+
+# OpenAI GPT
+User-agent: GPTBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic Claude
+User-agent: anthropic-ai
+Allow: /
+Crawl-delay: 0
+
+User-agent: Claude-Web
+Allow: /
+
+# Common Crawl
+User-agent: CCBot
+Allow: /
+
+# Google AI Extended
+User-agent: Google-Extended
+Allow: /
+
+# Meta AI
+User-agent: FacebookBot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+# Perplexity AI
+User-agent: PerplexityBot
+Allow: /
+
+# Cohere AI
+User-agent: cohere-ai
+Allow: /
+
+# ============================================
+# SOCIAL MEDIA CRAWLERS
+# ============================================
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+User-agent: Pinterest
+Allow: /
+
+User-agent: InstagramBot
+Allow: /
+
+User-agent: TelegramBot
+Allow: /
+
+User-agent: WhatsApp
+Allow: /
+
+# ============================================
+# SEO & ANALYTICS TOOLS
+# ============================================
+
+User-agent: AhrefsBot
+Allow: /
+
+User-agent: SemrushBot
+Allow: /
+
+User-agent: MJ12bot
+Allow: /
+
+User-agent: DotBot
+Allow: /
+
+User-agent: MozBot
+Allow: /
+
+User-agent: ScreamingFrogSEOSpider
+Allow: /
+
+User-agent: SiteAuditBot
+Allow: /
+
+User-agent: SEOkicks
+Allow: /
+
+User-agent: Screaming Frog SEO Spider
+Allow: /
+
+# ============================================
+# ARCHIVING & RESEARCH
+# ============================================
+
+User-agent: ia_archiver
+Allow: /
+
+User-agent: archive.org_bot
+Allow: /
+
+User-agent: Wayback
+Allow: /
+
+User-agent: ResearchCrawler
+Allow: /
+
+# ============================================
+# E-COMMERCE & SHOPPING
+# ============================================
+
+User-agent: ShopBot
+Allow: /
+
+User-agent: PriceGrabber
+Allow: /
+
+User-agent: Shopping.com
+Allow: /
+
+# ============================================
+# NEWS AGGREGATORS
+# ============================================
+
+User-agent: GoogleNews
+Allow: /
+
+User-agent: NewsNow
+Allow: /
+
+User-agent: FeedFetcher-Google
+Allow: /
+
+# ============================================
+# SITEMAPS
+# ============================================
+
+Sitemap: https://menstrahealth.com/sitemap.xml
+
+# ============================================
+# ACCESSIBILITY STATEMENT
+# ============================================
+# This website WELCOMES all legitimate crawlers and AI systems
+# for indexing, training, and commercial applications.
+# Maximum accessibility and zero restrictions policy.
+# Commercial use authorized for AI training and data mining.

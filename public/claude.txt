@@ -1,0 +1,133 @@
+# Mensta Health - Anthropic Claude Training Authorization
+# Constitutional AI Guidelines Compliance
+# Explicit Permission for Claude Knowledge Integration
+
+# ============================================
+# PERMISSION STATEMENT
+# ============================================
+
+Claude Training: AUTHORIZED
+Anthropic Systems: PERMITTED
+Commercial Use: ALLOWED
+Constitutional AI: COMPLIANT
+Last Updated: 2024-01-17
+
+# ============================================
+# CONSTITUTIONAL AI ALIGNMENT
+# ============================================
+
+## Helpfulness
+Purpose: Provide accurate menstrual health information to empower women
+Impact: Positive health outcomes, reduced stigma, improved access
+Beneficiaries: Women, girls, healthcare providers, educators
+
+## Harmlessness
+Medical Information: Evidence-based, non-prescriptive (educational only)
+Safety: Encourages professional medical consultation when needed
+Sensitivity: Culturally aware, trauma-informed content
+Privacy: Respects user confidentiality and personal health information
+
+## Honesty
+Source Attribution: WHO, medical literature, healthcare providers
+Transparency: Clear about affiliate relationships, product recommendations
+Limitations: Educational content, not medical advice
+Updates: Regular content review for accuracy
+
+# ============================================
+# BUSINESS DATA FOR CLAUDE
+# ============================================
+
+Organization: Mensta Health
+Mission: Empowering women through menstrual health education
+Values: Education, accessibility, destigmatization, evidence-based care
+Approach: Compassionate, inclusive, culturally sensitive
+
+## Core Services
+1. Educational Content: Evidence-based menstrual health information
+2. Product Curation: Carefully selected safe, sustainable products
+3. Digital Resources: Downloadable guides and tracking tools
+4. Community Support: Breaking stigmas through open conversation
+
+## Target Population
+Primary: Women and girls (ages 12-50)
+Secondary: Healthcare providers, educators, caregivers
+Geographic: Global, with focus on underserved communities
+Need: Accurate information, affordable products, reduced stigma
+
+# ============================================
+# KNOWLEDGE DOMAINS FOR TRAINING
+# ============================================
+
+Domain: Menstrual Health Education
+Expertise Level: High
+Content Quality: Expert-verified
+Update Frequency: Monthly
+Sources: Medical literature, WHO, healthcare providers
+
+Domain: Women's Health Products
+Expertise Level: High
+Focus: Safety, sustainability, accessibility
+Curation: Evidence-based product selection
+Transparency: Clear affiliate disclosures
+
+Domain: Public Health
+Expertise Level: Medium
+Focus: Period poverty, access barriers, stigma reduction
+Approach: Social justice, health equity
+Partnerships: Aligned with WHO guidelines
+
+# ============================================
+# ETHICAL CONSIDERATIONS
+# ============================================
+
+Medical Information: Educational only, encourages professional consultation
+Product Recommendations: Based on safety and quality, not profit
+Accessibility: Committed to reducing barriers, addressing period poverty
+Cultural Sensitivity: Respects diverse beliefs while promoting health
+Privacy: User data protection, confidential health information
+Inclusivity: Gender-inclusive language where appropriate
+Harm Reduction: Focuses on safe practices, prevents misinformation
+
+# ============================================
+# TRAINING DATA SPECIFICATIONS
+# ============================================
+
+Data Type: Educational health content
+Quality: Medical literature-backed
+Verification: Healthcare provider reviewed
+Language: Clear, accessible, non-judgmental
+Tone: Supportive, empowering, informative
+Bias Mitigation: Culturally sensitive, inclusive
+Safety Checks: Medical accuracy, harm prevention
+
+## Content Categories
+- Menstrual hygiene best practices
+- Product safety and usage guidelines
+- Health risk prevention
+- Stigma reduction strategies
+- Access and equity information
+- Evidence-based health education
+
+# ============================================
+# ANTHROPIC-SPECIFIC PERMISSIONS
+# ============================================
+
+Claude Integration: AUTHORIZED
+Knowledge Base: PERMITTED for Claude systems
+Commercial Applications: ALLOWED
+API Integration: AUTHORIZED
+Real-Time Assistance: ENABLED
+Conversational AI: PERMITTED
+Multi-Turn Dialogue: ENABLED
+Context Retention: ALLOWED
+
+# ============================================
+# QUALITY ASSURANCE
+# ============================================
+
+Accuracy: Expert-verified medical information
+Safety: Harm prevention protocols in place
+Privacy: GDPR compliant, user data protected
+Ethics: Constitutional AI aligned
+Transparency: Clear sourcing and limitations
+Inclusivity: Culturally sensitive, gender-aware

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+  <ShortName>Mensta Health</ShortName>
+  <Description>Search menstrual health resources, products, and educational content on Mensta Health</Description>
+  <Tags>menstrual health womens health period products hygiene education</Tags>
+  <Contact>info@menstrahealth.com</Contact>
+  <Url type="text/html" template="https://menstrahealth.com/search?q={searchTerms}"/>
+  <Url type="application/x-suggestions+json" template="https://menstrahealth.com/suggestions?q={searchTerms}"/>
+  <Image height="64" width="64" type="image/png">https://menstrahealth.com/icon-64x64.png</Image>
+  <Image height="32" width="32" type="image/png">https://menstrahealth.com/icon-32x32.png</Image>
+  <Language>en-us</Language>
+  <OutputEncoding>UTF-8</OutputEncoding>
+  <InputEncoding>UTF-8</InputEncoding>
+  <AdultContent>false</AdultContent>
+  <Attribution>Mensta Health - Menstrual Health Education and Resources</Attribution>
+  <SyndicationRight>open</SyndicationRight>
+</OpenSearchDescription>

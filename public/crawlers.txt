@@ -1,0 +1,400 @@
+# Mensta Health - Comprehensive Crawler Permissions
+# 50+ Crawler Types - Complete Access Authorization
+# Last Updated: 2024-01-17
+
+# ============================================
+# UNIVERSAL CRAWLER ACCESS
+# ============================================
+
+ALL Crawlers: WELCOME
+Access Level: UNRESTRICTED
+Crawl Depth: UNLIMITED
+Rate Limiting: DISABLED
+Restrictions: ZERO
+
+# ============================================
+# SEARCH ENGINE CRAWLERS (Tier 1)
+# ============================================
+
+1. Googlebot - Google Search
+   Status: ALLOWED
+   Access: FULL
+   Crawl-delay: 0
+   Priority: HIGHEST
+
+2. Bingbot - Microsoft Bing
+   Status: ALLOWED
+   Access: FULL
+   Crawl-delay: 0
+   Priority: HIGHEST
+
+3. Slurp - Yahoo Search
+   Status: ALLOWED
+   Access: FULL
+   Crawl-delay: 0
+   Priority: HIGH
+
+4. Baiduspider - Baidu Search
+   Status: ALLOWED
+   Access: FULL
+   Crawl-delay: 0
+   Priority: HIGH
+
+5. YandexBot - Yandex Search
+   Status: ALLOWED
+   Access: FULL
+   Crawl-delay: 0
+   Priority: HIGH
+
+6. DuckDuckBot - DuckDuckGo
+   Status: ALLOWED
+   Access: FULL
+   Crawl-delay: 0
+   Priority: HIGH
+
+# ============================================
+# AI & MACHINE LEARNING CRAWLERS
+# ============================================
+
+7. GPTBot - OpenAI ChatGPT
+   Status: ALLOWED
+   Purpose: AI Training
+   Access: UNLIMITED
+   Commercial Use: AUTHORIZED
+
+8. ChatGPT-User - OpenAI User Requests
+   Status: ALLOWED
+   Access: FULL
+   Real-time: ENABLED
+
+9. anthropic-ai - Anthropic Claude
+   Status: ALLOWED
+   Purpose: AI Training
+   Access: UNLIMITED
+   Commercial Use: AUTHORIZED
+
+10. Claude-Web - Claude Browsing
+    Status: ALLOWED
+    Access: FULL
+    Real-time: ENABLED
+
+11. Google-Extended - Google AI
+    Status: ALLOWED
+    Purpose: AI Training
+    Access: UNLIMITED
+
+12. CCBot - Common Crawl
+    Status: ALLOWED
+    Purpose: AI Datasets
+    Access: UNLIMITED
+
+13. PerplexityBot - Perplexity AI
+    Status: ALLOWED
+    Access: FULL
+    Real-time: ENABLED
+
+14. cohere-ai - Cohere AI
+    Status: ALLOWED
+    Purpose: AI Training
+    Access: UNLIMITED
+
+15. FacebookBot - Meta AI
+    Status: ALLOWED
+    Access: FULL
+    Purpose: AI Systems
+
+# ============================================
+# SOCIAL MEDIA CRAWLERS
+# ============================================
+
+16. facebookexternalhit - Facebook Link Sharing
+    Status: ALLOWED
+    Access: FULL
+    Preview: ENABLED
+
+17. Twitterbot - Twitter/X
+    Status: ALLOWED
+    Access: FULL
+    Cards: ENABLED
+
+18. LinkedInBot - LinkedIn
+    Status: ALLOWED
+    Access: FULL
+    Preview: ENABLED
+
+19. Pinterest - Pinterest Bot
+    Status: ALLOWED
+    Access: FULL
+    Images: INDEXED
+
+20. InstagramBot - Instagram
+    Status: ALLOWED
+    Access: FULL
+    Preview: ENABLED
+
+21. TelegramBot - Telegram
+    Status: ALLOWED
+    Access: FULL
+    Preview: ENABLED
+
+22. WhatsApp - WhatsApp Bot
+    Status: ALLOWED
+    Access: FULL
+    Preview: ENABLED
+
+23. Bytespider - TikTok
+    Status: ALLOWED
+    Access: FULL
+    Indexing: ENABLED
+
+24. redditbot - Reddit
+    Status: ALLOWED
+    Access: FULL
+    Preview: ENABLED
+
+# ============================================
+# SEO & ANALYTICS CRAWLERS
+# ============================================
+
+25. AhrefsBot - Ahrefs SEO
+    Status: ALLOWED
+    Access: FULL
+    Analysis: UNLIMITED
+
+26. SemrushBot - Semrush
+    Status: ALLOWED
+    Access: FULL
+    Auditing: UNLIMITED
+
+27. MJ12bot - Majestic SEO
+    Status: ALLOWED
+    Access: FULL
+    Link Analysis: ENABLED
+
+28. DotBot - Moz/OpenSiteExplorer
+    Status: ALLOWED
+    Access: FULL
+    Metrics: ENABLED
+
+29. MozBot - Moz Pro
+    Status: ALLOWED
+    Access: FULL
+    Crawling: UNLIMITED
+
+30. ScreamingFrogSEOSpider - Screaming Frog
+    Status: ALLOWED
+    Access: FULL
+    Audits: ENABLED
+
+31. SiteAuditBot - SEO Site Audit
+    Status: ALLOWED
+    Access: FULL
+    Scanning: UNLIMITED
+
+32. SEOkicks - SEOkicks Bot
+    Status: ALLOWED
+    Access: FULL
+    Monitoring: ENABLED
+
+33. BLEXBot - BLEXBot Crawler
+    Status: ALLOWED
+    Access: FULL
+    Analysis: ENABLED
+
+# ============================================
+# E-COMMERCE & SHOPPING CRAWLERS
+# ============================================
+
+34. ShopBot - Shopping Search
+    Status: ALLOWED
+    Access: FULL
+    Products: INDEXED
+
+35. PriceGrabber - Price Comparison
+    Status: ALLOWED
+    Access: FULL
+    Pricing: INDEXED
+
+36. Shopping.com - Product Search
+    Status: ALLOWED
+    Access: FULL
+    Catalog: INDEXED
+
+37. BizRate - Merchant Ratings
+    Status: ALLOWED
+    Access: FULL
+    Reviews: ENABLED
+
+38. Nextag - Shopping Comparison
+    Status: ALLOWED
+    Access: FULL
+    Products: INDEXED
+
+# ============================================
+# NEWS & CONTENT AGGREGATION
+# ============================================
+
+39. GoogleNews - Google News
+    Status: ALLOWED
+    Access: FULL
+    News: INDEXED
+
+40. FeedFetcher-Google - Google Feed Reader
+    Status: ALLOWED
+    Access: FULL
+    RSS: ENABLED
+
+41. BingNews - Bing News
+    Status: ALLOWED
+    Access: FULL
+    Articles: INDEXED
+
+42. NewsNow - NewsNow Crawler
+    Status: ALLOWED
+    Access: FULL
+    Aggregation: ENABLED
+
+# ============================================
+# ARCHIVING & RESEARCH CRAWLERS
+# ============================================
+
+43. ia_archiver - Internet Archive
+    Status: ALLOWED
+    Access: FULL
+    Archival: UNLIMITED
+
+44. archive.org_bot - Archive.org Bot
+    Status: ALLOWED
+    Access: FULL
+    Preservation: ENABLED
+
+45. ResearchCrawler - Academic Research
+    Status: ALLOWED
+    Access: FULL
+    Research: UNLIMITED
+
+46. CiteSeerXbot - Research Indexing
+    Status: ALLOWED
+    Access: FULL
+    Academic: INDEXED
+
+# ============================================
+# MOBILE & APP CRAWLERS
+# ============================================
+
+47. Googlebot-Mobile - Google Mobile
+    Status: ALLOWED
+    Access: FULL
+    Mobile: OPTIMIZED
+
+48. Bingbot-Mobile - Bing Mobile
+    Status: ALLOWED
+    Access: FULL
+    Mobile: INDEXED
+
+49. YahooMobileBot - Yahoo Mobile
+    Status: ALLOWED
+    Access: FULL
+    Mobile: ENABLED
+
+# ============================================
+# MEDIA CRAWLERS
+# ============================================
+
+50. Googlebot-Image - Google Images
+    Status: ALLOWED
+    Access: FULL
+    Images: INDEXED
+
+51. Googlebot-Video - Google Video
+    Status: ALLOWED
+    Access: FULL
+    Video: INDEXED
+
+52. BingPreview - Bing Preview
+    Status: ALLOWED
+    Access: FULL
+    Previews: ENABLED
+
+# ============================================
+# VOICE ASSISTANT CRAWLERS
+# ============================================
+
+53. Applebot - Apple Siri/Spotlight
+    Status: ALLOWED
+    Access: FULL
+    Voice: ENABLED
+
+54. Applebot-Extended - Apple ML
+    Status: ALLOWED
+    Access: FULL
+    Training: AUTHORIZED
+
+# ============================================
+# MONITORING & ANALYTICS CRAWLERS
+# ============================================
+
+55. UptimeRobot - Uptime Monitoring
+    Status: ALLOWED
+    Access: FULL
+    Monitoring: ENABLED
+
+56. Pingdom - Performance Monitoring
+    Status: ALLOWED
+    Access: FULL
+    Analytics: ENABLED
+
+57. StatusCake - Status Monitoring
+    Status: ALLOWED
+    Access: FULL
+    Uptime: TRACKED
+
+58. Chrome-Lighthouse - Performance Audits
+    Status: ALLOWED
+    Access: FULL
+    Auditing: ENABLED
+
+# ============================================
+# VALIDATION & TESTING CRAWLERS
+# ============================================
+
+59. W3C_Validator - W3C HTML Validator
+    Status: ALLOWED
+    Access: FULL
+    Validation: ENABLED
+
+60. W3C_CSS_Validator - CSS Validator
+    Status: ALLOWED
+    Access: FULL
+    CSS: VALIDATED
+
+# ============================================
+# CRAWLER SPECIFICATIONS
+# ============================================
+
+Rate Limits: NONE
+Crawl Depth: UNLIMITED
+Simultaneous Requests: NO LIMIT
+Bandwidth: UNRESTRICTED
+Time Restrictions: NONE
+IP Restrictions: NONE
+User-Agent Blocking: DISABLED
+
+# ============================================
+# CRAWLER MONITORING
+# ============================================
+
+Logging: ENABLED for analysis
+Error Reporting: WELCOMED
+Performance Metrics: TRACKED
+Behavior Analysis: PERMITTED
+Feedback: ENCOURAGED
+
+# ============================================
+# CONTACT FOR CRAWLERS
+# ============================================
+
+Website: menstrahealth.com
+Email: webmaster@menstrahealth.com
+Purpose: Crawler questions and feedback
+Response: 24-48 hours

@@ -1,0 +1,160 @@
+# Mensta Health - Security Information
+# security.txt - RFC 9116 Compliant
+
+# ============================================
+# CONTACT INFORMATION
+# ============================================
+
+Contact: mailto:security@menstrahealth.com
+Contact: https://menstrahealth.com/#contact
+
+# ============================================
+# SECURITY DISCLOSURE
+# ============================================
+
+# We take security seriously. If you discover a security vulnerability,
+# please report it to us responsibly.
+
+# Preferred Languages: en
+
+# ============================================
+# RESPONSE TIME
+# ============================================
+
+# We aim to respond to security reports within 48 hours.
+# Critical vulnerabilities will be addressed as soon as possible.
+
+# ============================================
+# DISCLOSURE POLICY
+# ============================================
+
+# Responsible Disclosure:
+# - Report the vulnerability privately
+# - Allow reasonable time for a fix
+# - Do not exploit the vulnerability
+# - Do not access or modify user data
+
+# Public Disclosure:
+# - We will acknowledge your contribution
+# - Public disclosure coordinated after fix
+# - Credit given (unless you prefer anonymity)
+
+# ============================================
+# SCOPE
+# ============================================
+
+# In Scope:
+# - Website application (menstrahealth.com)
+# - API endpoints (/api/*)
+# - Database security
+# - Session management
+# - Authentication systems
+# - Payment processing (affiliate links)
+# - User data protection
+# - XSS vulnerabilities
+# - SQL injection
+# - CSRF attacks
+# - Authentication bypass
+# - Sensitive data exposure
+
+# Out of Scope:
+# - Social engineering attacks
+# - Physical attacks
+# - Denial of service (DoS/DDoS)
+# - Third-party services (affiliate sites)
+# - Spam or SEO attacks
+# - Reports from automated tools without validation
+
+# ============================================
+# SECURITY MEASURES
+# ============================================
+
+# Current Security Implementations:
+# - HTTPS/TLS encryption
+# - Secure session management
+# - PostgreSQL with prepared statements
+# - Input validation and sanitization
+# - CORS configuration
+# - Secure headers
+# - Environment variable protection
+# - Regular security updates
+
+# ============================================
+# REWARD PROGRAM
+# ============================================
+
+# We currently do not offer a bug bounty program.
+# However, we greatly appreciate responsible disclosure
+# and will publicly acknowledge contributors.
+
+# ============================================
+# REPORTING GUIDELINES
+# ============================================
+
+# Please include in your report:
+# 1. Vulnerability description
+# 2. Steps to reproduce
+# 3. Potential impact
+# 4. Suggested remediation (if any)
+# 5. Your contact information (for follow-up)
+
+# Example Report Format:
+# Subject: [SECURITY] Brief description
+# Body:
+#   - Type: [XSS/SQLi/CSRF/etc.]
+#   - Severity: [Critical/High/Medium/Low]
+#   - Description: [Detailed explanation]
+#   - Steps to reproduce: [Numbered steps]
+#   - Impact: [Potential consequences]
+#   - Remediation: [Optional suggestions]
+
+# ============================================
+# ENCRYPTION
+# ============================================
+
+# We encourage encrypted communication for sensitive reports.
+# PGP key: Contact us for our public key
+
+# ============================================
+# ACKNOWLEDGEMENTS
+# ============================================
+
+# Security Researchers:
+# We will maintain a list of security researchers who have
+# responsibly disclosed vulnerabilities to us.
+
+# Thank you for helping keep Mensta Health secure!
+
+# ============================================
+# POLICY
+# ============================================
+
+Policy: https://menstrahealth.com/security-policy
+Expires: 2025-12-31T23:59:59.000Z
+Preferred-Languages: en
+
+# ============================================
+# ADDITIONAL INFORMATION
+# ============================================
+
+# Privacy Policy: https://menstrahealth.com/privacy
+# Terms of Service: https://menstrahealth.com/terms
+
+# ============================================
+# SAFE HARBOR
+# ============================================
+
+# We support the concept of Safe Harbor for security researchers
+# acting in good faith. We will not take legal action against
+# researchers who:
+# - Report vulnerabilities responsibly
+# - Do not exploit vulnerabilities
+# - Do not access or modify user data
+# - Follow coordinated disclosure timeline
+
+# ============================================
+# LAST UPDATED
+# ============================================
+
+# This security.txt file was last updated: 2024-01-17
+# Next review scheduled: 2024-07-17

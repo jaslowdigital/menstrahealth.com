@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" 
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Mensta Health - Menstrual Health Education</title>
+    <link>https://menstrahealth.com</link>
+    <description>Comprehensive menstrual health resources, education, and support. Breaking stigmas, promoting wellness, and ensuring every woman has access to menstrual hygiene knowledge and products.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 17 Jan 2024 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://menstrahealth.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <generator>Mensta Health</generator>
+    <image>
+      <url>https://menstrahealth.com/logo.png</url>
+      <title>Mensta Health</title>
+      <link>https://menstrahealth.com</link>
+    </image>
+    
+    <item>
+      <title>Key Practices for Menstrual Hygiene</title>
+      <link>https://menstrahealth.com/#practices</link>
+      <guid>https://menstrahealth.com/#practices</guid>
+      <pubDate>Thu, 17 Jan 2024 00:00:00 GMT</pubDate>
+      <description>Essential guidelines to maintain health, prevent infections, and promote comfort during menstruation.</description>
+      <content:encoded><![CDATA[
+        <h2>Key Practices for Menstrual Hygiene</h2>
+        <p>Essential guidelines to maintain health, prevent infections, and promote comfort during menstruation.</p>
+        <ul>
+          <li><strong>Product Choice and Change:</strong> Regularly changing menstrual products (pads, tampons, cups, or reusable cloths) is essential to prevent infections and irritation.</li>
+          <li><strong>Genital Hygiene:</strong> Washing the genital area with mild, unscented soap and water is crucial, but avoid douching, as it can disrupt the natural balance of bacteria.</li>
+          <li><strong>Hand Hygiene:</strong> Thoroughly washing hands before and after handling menstrual products is vital to prevent the spread of infections.</li>
+        </ul>
+      ]]></content:encoded>
+      <category>Menstrual Health</category>
+      <category>Women's Health</category>
+      <category>Hygiene Education</category>
+    </item>
+    
+    <item>
+      <title>Health Implications of Poor Menstrual Hygiene</title>
+      <link>https://menstrahealth.com/#health</link>
+      <guid>https://menstrahealth.com/#health</guid>
+      <pubDate>Thu, 17 Jan 2024 00:00:00 GMT</pubDate>
+      <description>Understanding the serious health consequences of inadequate menstrual hygiene practices.</description>
+      <content:encoded><![CDATA[
+        <h2>Health Implications of Poor Menstrual Hygiene</h2>
+        <p>Poor menstrual hygiene can lead to various health issues:</p>
+        <ul>
+          <li><strong>Infections:</strong> Urinary tract infections, reproductive tract infections, and other infections</li>
+          <li><strong>Skin Issues:</strong> Irritation, rashes, and infections from unsuitable materials</li>
+          <li><strong>Long-term Health:</strong> Increased risk of cervical cancer and other complications</li>
+          <li><strong>Psychological Impact:</strong> Anxiety, stress, and shame affecting overall well-being</li>
+        </ul>
+      ]]></content:encoded>
+      <category>Health Risks</category>
+      <category>Women's Health</category>
+      <category>Medical Information</category>
+    </item>
+    
+    <item>
+      <title>Addressing Barriers to Menstrual Hygiene</title>
+      <link>https://menstrahealth.com/#barriers</link>
+      <guid>https://menstrahealth.com/#barriers</guid>
+      <pubDate>Thu, 17 Jan 2024 00:00:00 GMT</pubDate>
+      <description>Understanding and overcoming the challenges that prevent access to proper menstrual health and hygiene.</description>
+      <content:encoded><![CDATA[
+        <h2>Addressing Barriers to Menstrual Hygiene</h2>
+        <p>Key barriers include:</p>
+        <ul>
+          <li><strong>Period Poverty:</strong> Lack of access to affordable menstrual products, clean water, and safe sanitation facilities</li>
+          <li><strong>Education Gap:</strong> Lack of knowledge about menstrual hygiene leading to poor practices</li>
+          <li><strong>Stigma and Shame:</strong> Cultural taboos preventing open discussion and proper care</li>
+        </ul>
+      ]]></content:encoded>
+      <category>Period Poverty</category>
+      <category>Social Issues</category>
+      <category>Health Equity</category>
+    </item>
+    
+  </channel>
+</rss>

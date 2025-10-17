@@ -1,0 +1,192 @@
+# Mensta Health - Meta Tags Recommendations
+# SEO & Social Media Optimization
+
+# ============================================
+# PRIMARY META TAGS
+# ============================================
+
+## Homepage
+Title: Mensta Health - Empowering Women's Menstrual Health & Hygiene
+Description: Comprehensive menstrual health resources, education, and support. Breaking stigmas, promoting wellness, and ensuring every woman has access to menstrual hygiene knowledge and products.
+Keywords: menstrual health, period products, menstrual hygiene, women's health, period care, feminine hygiene
+
+## Products Page
+Title: Menstrual Health Products & Educational Resources | Mensta Health
+Description: Discover quality organic menstrual pads, menstrual cups, and downloadable health guides. Carefully curated products for safe, sustainable period care.
+Keywords: organic menstrual pads, menstrual cup, period products, eco-friendly period care, menstrual health guides
+
+# ============================================
+# OPEN GRAPH TAGS (Facebook, LinkedIn)
+# ============================================
+
+og:site_name: Mensta Health
+og:type: website
+og:url: https://menstrahealth.com
+og:title: Mensta Health - Empowering Women's Menstrual Health
+og:description: Comprehensive resources and education for menstrual health and hygiene practices. Breaking stigmas and promoting wellness.
+og:image: https://menstrahealth.com/og-image.png
+og:image:width: 1200
+og:image:height: 630
+og:image:alt: Mensta Health - Women's Menstrual Health Education
+og:locale: en_US
+
+# ============================================
+# TWITTER CARD TAGS
+# ============================================
+
+twitter:card: summary_large_image
+twitter:site: @menstahealth
+twitter:creator: @menstahealth
+twitter:title: Mensta Health - Empowering Women's Menstrual Health
+twitter:description: Comprehensive menstrual health resources, education, and support for women worldwide.
+twitter:image: https://menstrahealth.com/twitter-card.png
+twitter:image:alt: Mensta Health Platform
+
+# ============================================
+# ADDITIONAL META TAGS
+# ============================================
+
+## Viewport
+viewport: width=device-width, initial-scale=1.0, maximum-scale=5.0
+
+## Charset
+charset: UTF-8
+
+## Theme Color
+theme-color: #E91E63
+msapplication-TileColor: #E91E63
+
+## Author
+author: Mensta Health Team
+
+## Robots
+robots: index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1
+
+## Googlebot
+googlebot: index, follow
+
+## Language
+language: English
+content-language: en-US
+
+## Distribution
+distribution: global
+
+## Rating
+rating: general
+
+## Revisit After
+revisit-after: 7 days
+
+## Category
+category: Health, Women's Health, Education
+
+# ============================================
+# MOBILE APP TAGS
+# ============================================
+
+## Apple iOS
+apple-mobile-web-app-capable: yes
+apple-mobile-web-app-status-bar-style: default
+apple-mobile-web-app-title: Mensta Health
+apple-touch-fullscreen: yes
+
+## Microsoft
+msapplication-starturl: /
+msapplication-tooltip: Mensta Health - Menstrual Health Education
+msapplication-task: name=Products;action-uri=/products;icon-uri=/icon-products.ico
+msapplication-task: name=Resources;action-uri=/#resources;icon-uri=/icon-resources.ico
+
+# ============================================
+# PINTEREST TAGS
+# ============================================
+
+pin:description: Empowering women through menstrual health education and quality period products
+pin:media: https://menstrahealth.com/pin-image.png
+
+# ============================================
+# SCHEMA.ORG TAGS
+# ============================================
+
+See schema.org.json for complete structured data
+
+# ============================================
+# CANONICAL TAGS
+# ============================================
+
+Homepage: <link rel="canonical" href="https://menstrahealth.com/">
+Products: <link rel="canonical" href="https://menstrahealth.com/products">
+
+# ============================================
+# ALTERNATE LANGUAGE TAGS (Future)
+# ============================================
+
+## Planned Languages
+hreflang="en": https://menstrahealth.com/
+hreflang="es": https://menstrahealth.com/es/
+hreflang="fr": https://menstrahealth.com/fr/
+hreflang="x-default": https://menstrahealth.com/
+
+# ============================================
+# PRECONNECT & DNS-PREFETCH
+# ============================================
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="dns-prefetch" href="https://images.unsplash.com">
+
+# ============================================
+# MANIFEST & ICONS
+# ============================================
+
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#E91E63">
+
+# ============================================
+# FEED & SITEMAP
+# ============================================
+
+<link rel="alternate" type="application/rss+xml" title="Mensta Health RSS Feed" href="/feed.xml">
+<link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
+
+# ============================================
+# SEARCH
+# ============================================
+
+<link rel="search" type="application/opensearchdescription+xml" title="Mensta Health Search" href="/opensearch.xml">
+
+# ============================================
+# COPYRIGHT & LICENSE
+# ============================================
+
+copyright: © 2024 Mensta Health. All rights reserved.
+dcterms.rights: © 2024 Mensta Health
+dcterms.rightsHolder: Mensta Health
+
+# ============================================
+# VERIFICATION TAGS (Update with actual codes)
+# ============================================
+
+google-site-verification: [To be added]
+msvalidate.01: [To be added]
+yandex-verification: [To be added]
+pinterest-site-verification: [To be added]
+facebook-domain-verification: [To be added]
+
+# ============================================
+# ANALYTICS & TRACKING (Privacy-Compliant)
+# ============================================
+
+## To be implemented with user consent
+Google Analytics: [To be configured]
+Google Tag Manager: [To be configured]
+
+# ============================================
+# PERFORMANCE HINTS
+# ============================================
+
+<link rel="preload" as="font" type="font/woff2" href="/fonts/inter.woff2" crossorigin>
+<link rel="preload" as="image" href="/hero-image.webp">

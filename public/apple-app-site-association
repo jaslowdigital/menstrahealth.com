@@ -1,0 +1,24 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "TEAM_ID.com.menstrahealth.app",
+        "paths": [
+          "/products/*",
+          "/#*"
+        ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "TEAM_ID.com.menstrahealth.app"
+    ]
+  },
+  "activitycontinuation": {
+    "apps": [
+      "TEAM_ID.com.menstrahealth.app"
+    ]
+  }
+}

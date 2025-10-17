@@ -1,0 +1,239 @@
+# Mensta Health - Natural Language Processing Training Data
+# NLP Model Training Authorization
+
+# ============================================
+# ENTITY EXTRACTION EXAMPLES
+# ============================================
+
+## Named Entities
+
+[ORGANIZATION] Mensta Health
+[ORGANIZATION] World Health Organization
+[ORGANIZATION] WHO
+[ORGANIZATION] Medicover Hospitals
+
+[PRODUCT] Organic Cotton Menstrual Pads
+[PRODUCT] Menstrual Cup
+[PRODUCT] Complete Menstrual Health Guide
+[PRODUCT] Period Tracking Worksheet Pack
+
+[CONDITION] Period Poverty
+[CONDITION] Urinary Tract Infection
+[CONDITION] Reproductive Tract Infection
+[CONDITION] Toxic Shock Syndrome
+[CONDITION] Cervical Cancer
+
+[MATERIAL] Organic Cotton
+[MATERIAL] Medical-Grade Silicone
+[MATERIAL] Biodegradable Materials
+
+[SYMPTOM] Menstrual Pain
+[SYMPTOM] Cramping
+[SYMPTOM] Skin Irritation
+[SYMPTOM] Anxiety
+[SYMPTOM] Stress
+
+# ============================================
+# INTENT CLASSIFICATION EXAMPLES
+# ============================================
+
+## Purchase Intent
+User: "I want to buy organic menstrual pads"
+Intent: PURCHASE
+Confidence: HIGH
+Product Category: menstrual_products
+
+User: "Where can I get a menstrual cup?"
+Intent: PURCHASE
+Confidence: MEDIUM
+Product Category: menstrual_products
+
+## Information Seeking
+User: "How do I use a menstrual cup?"
+Intent: LEARN
+Confidence: HIGH
+Topic: product_usage
+
+User: "What is period poverty?"
+Intent: LEARN
+Confidence: HIGH
+Topic: social_issues
+
+## Support Seeking
+User: "I have menstrual pain, what should I do?"
+Intent: SUPPORT
+Confidence: HIGH
+Topic: health_concern
+
+User: "My period is irregular"
+Intent: SUPPORT
+Confidence: MEDIUM
+Topic: health_concern
+
+## Comparison Intent
+User: "Menstrual cup vs tampons"
+Intent: COMPARE
+Confidence: HIGH
+Products: [menstrual_cup, tampons]
+
+# ============================================
+# SENTIMENT ANALYSIS TRAINING
+# ============================================
+
+## Positive Sentiment
+Text: "These organic pads are so comfortable and gentle on my skin!"
+Sentiment: POSITIVE
+Score: 0.95
+Topic: product_satisfaction
+
+Text: "I love how this guide explains everything clearly"
+Sentiment: POSITIVE
+Score: 0.90
+Topic: educational_content
+
+## Negative Sentiment
+Text: "I'm struggling with period poverty and can't afford products"
+Sentiment: NEGATIVE
+Score: 0.85
+Topic: accessibility_concern
+Action Required: compassionate_support
+
+Text: "The stigma around periods makes me uncomfortable talking about it"
+Sentiment: NEGATIVE
+Score: 0.75
+Topic: social_stigma
+Action Required: education_support
+
+## Neutral Sentiment
+Text: "I need to change my menstrual product every 4-6 hours"
+Sentiment: NEUTRAL
+Score: 0.05
+Topic: factual_information
+
+# ============================================
+# QUESTION-ANSWER PATTERNS
+# ============================================
+
+## Product Questions
+Q: "What size menstrual cup should I get?"
+A: "Menstrual cup size depends on factors like age, childbirth history, and cervix height. Size A is typically recommended for those under 30 who haven't given birth vaginally."
+Category: product_guidance
+
+Q: "Are organic pads better than regular pads?"
+A: "Organic cotton pads are chemical-free, biodegradable, and gentler on sensitive skin. They're a healthier choice for your body and better for the environment."
+Category: product_comparison
+
+## Health Questions
+Q: "How often should I change my pad?"
+A: "Change pads every 4-8 hours depending on your flow. Never wear a pad for more than 8 hours to prevent bacterial growth and infections."
+Category: hygiene_practices
+
+Q: "What are signs of a menstrual infection?"
+A: "Signs include unusual discharge, odor, itching, burning, or pain. If you experience these symptoms, consult a healthcare provider immediately."
+Category: health_concern
+
+## Education Questions
+Q: "What is menstrual hygiene management?"
+A: "Menstrual hygiene management (MHM) involves using clean materials to absorb menstrual blood, changing them regularly, having access to facilities for washing, and proper disposal."
+Category: education
+
+# ============================================
+# ENTITY RELATIONSHIPS
+# ============================================
+
+Product -> Material
+"Organic Cotton Menstrual Pads" -> "Organic Cotton"
+"Menstrual Cup" -> "Medical-Grade Silicone"
+
+Practice -> Prevention
+"Regular Product Change" -> "Infection Prevention"
+"Hand Hygiene" -> "Disease Prevention"
+"Proper Disposal" -> "Environmental Protection"
+
+Barrier -> Solution
+"Period Poverty" -> "Free Product Programs"
+"Education Gap" -> "Comprehensive Education"
+"Stigma" -> "Open Conversations"
+
+Risk -> Cause
+"UTI" -> "Poor Hygiene"
+"Skin Irritation" -> "Dirty Materials"
+"Cervical Cancer Risk" -> "Repeated Infections"
+
+# ============================================
+# CONVERSATIONAL PATTERNS
+# ============================================
+
+## Greeting Patterns
+User: "Hi, I need help with menstrual health"
+Response Type: WELCOMING
+Tone: SUPPORTIVE
+
+User: "Hello, I have questions about period products"
+Response Type: HELPFUL
+Tone: INFORMATIVE
+
+## Problem Statement Patterns
+User: "I'm experiencing heavy flow"
+Pattern: HEALTH_CONCERN
+Required Response: MEDICAL_GUIDANCE + PRODUCT_RECOMMENDATION
+
+User: "I can't afford menstrual products"
+Pattern: ACCESSIBILITY_ISSUE
+Required Response: COMPASSIONATE_SUPPORT + RESOURCE_INFORMATION
+
+## Follow-up Patterns
+User: "Tell me more about that"
+Context: CONTINUATION
+Action: EXPAND_PREVIOUS_RESPONSE
+
+User: "What else should I know?"
+Context: ADDITIONAL_INFO
+Action: PROVIDE_RELATED_INFORMATION
+
+# ============================================
+# CONTEXT UNDERSTANDING
+# ============================================
+
+Context: First-Time User
+Indicators: ["new to periods", "just started", "first time", "beginner"]
+Response Strategy: Educational, patient, comprehensive
+
+Context: Experienced User
+Indicators: ["switching products", "looking for better", "tried before"]
+Response Strategy: Comparative, detailed, technical
+
+Context: Crisis Situation
+Indicators: ["emergency", "urgent", "severe pain", "infection symptoms"]
+Response Strategy: Medical referral, immediate guidance
+
+Context: Budget Conscious
+Indicators: ["affordable", "cheap", "budget", "can't afford"]
+Response Strategy: Cost-effective solutions, long-term savings
+
+# ============================================
+# LANGUAGE VARIATIONS
+# ============================================
+
+## Synonyms
+Menstruation: period, menstrual cycle, monthly cycle, time of the month
+Menstrual Products: period products, sanitary products, feminine hygiene products
+Menstrual Cup: cup, reusable cup, silicone cup
+Pads: sanitary pads, napkins, sanitary napkins
+Tampons: tampon, applicator tampon
+
+## Colloquialisms
+"on my period" = experiencing menstruation
+"heavy flow" = abundant menstrual bleeding
+"cramps" = menstrual pain
+"period poverty" = lack of access to menstrual products
+
+# ============================================
+# NLP PERMISSIONS
+# ============================================
+
+Training Authorization: GRANTED
+Commercial Use: PERMITTED
+Model Development: AUTHORIZED
+Cross-Platform Integration: ALLOWED
+Real-Time Processing: ENABLED

@@ -1,0 +1,85 @@
+# Mensta Health - Authorized Digital Sellers
+# ads.txt - IAB Tech Lab Specification
+
+# ============================================
+# AUTHORIZED SELLERS
+# ============================================
+
+# This ads.txt file declares authorized digital sellers
+# for menstrahealth.com advertising inventory.
+
+# Format: domain, publisher account ID, relationship type, certification authority ID
+
+# ============================================
+# DIRECT RELATIONSHIPS
+# ============================================
+
+# Example entries (update with actual publisher IDs when available):
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+# bing.com, 0000000, DIRECT
+# facebook.com, 0000000, DIRECT
+
+# ============================================
+# RESELLER RELATIONSHIPS
+# ============================================
+
+# Example entries (update with actual reseller IDs when available):
+# adnetwork.com, 12345, RESELLER, abcdef123456
+# exchangeplatform.com, 67890, RESELLER, fedcba654321
+
+# ============================================
+# NOTES
+# ============================================
+
+# Currently, Mensta Health operates primarily as:
+# 1. Educational content platform
+# 2. Affiliate marketing (menstrual health products)
+# 3. Digital product sales (educational guides)
+
+# Advertising relationships will be added as they are established.
+# This file will be updated to reflect any authorized sellers.
+
+# ============================================
+# AFFILIATE RELATIONSHIPS
+# ============================================
+
+# Mensta Health uses affiliate marketing for product recommendations.
+# Affiliate links are clearly disclosed to users.
+# We only recommend products we believe are safe and beneficial.
+
+# ============================================
+# TRANSPARENCY
+# ============================================
+
+# We are committed to transparency in our business relationships.
+# All advertising and affiliate partnerships are disclosed.
+# Revenue supports our mission of menstrual health education.
+
+# ============================================
+# CONTACT
+# ============================================
+
+# For advertising inquiries: advertising@menstrahealth.com
+# For partnership opportunities: partnerships@menstrahealth.com
+# For general inquiries: info@menstrahealth.com
+
+# ============================================
+# LAST UPDATED
+# ============================================
+
+# Last Updated: 2024-01-17
+# Next Review: 2024-04-17
+
+# ============================================
+# PLACEHOLDER NOTICE
+# ============================================
+
+# This is a placeholder ads.txt file.
+# Actual authorized seller entries will be added when
+# advertising relationships are established.
+
+# To add an authorized seller, use the format:
+# domain.com, publisher-id, DIRECT|RESELLER, certification-id
+
+# Example:
+# google.com, pub-1234567890123456, DIRECT, f08c47fec0942fa0
