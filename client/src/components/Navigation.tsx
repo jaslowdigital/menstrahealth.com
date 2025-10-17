@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
-import { Menu, X, Heart } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { Link, useLocation } from "wouter";
 
 export default function Navigation() {
@@ -21,14 +21,17 @@ export default function Navigation() {
         <div className="flex justify-between items-center h-16">
           <div className="flex items-center">
             <div className="flex-shrink-0">
-              <span 
-                className="text-2xl font-bold text-primary-pink flex items-center cursor-pointer"
+              <div 
+                className="flex items-center cursor-pointer"
                 onClick={() => scrollToSection('home')}
                 data-testid="logo-home"
               >
-                <Heart className="mr-2 h-6 w-6" />
-                Mensta Health
-              </span>
+                <img 
+                  src="/logo.png" 
+                  alt="Mensta Health Logo" 
+                  className="h-12 w-auto"
+                />
+              </div>
             </div>
           </div>
           

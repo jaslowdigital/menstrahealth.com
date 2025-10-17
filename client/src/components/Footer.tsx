@@ -1,4 +1,4 @@
-import { Heart, Facebook, Twitter, Instagram, Mail } from "lucide-react";
+import { Facebook, Twitter, Instagram, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 
@@ -15,10 +15,11 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-4 gap-8">
           <div className="space-y-4" data-testid="footer-brand">
-            <div className="text-2xl font-bold text-primary-pink flex items-center">
-              <Heart className="mr-2 h-6 w-6" />
-              Mensta Health
-            </div>
+            <img 
+              src="/logo.png" 
+              alt="Mensta Health Logo" 
+              className="h-16 w-auto"
+            />
             <p className="text-gray-300">
               Empowering women through comprehensive menstrual health education and resources.
             </p>
