@@ -18,7 +18,8 @@ export default function Footer() {
             <img 
               src="/logo.png" 
               alt="Mensta Health Logo" 
-              className="h-16 w-auto"
+              className="h-20 w-auto object-contain"
+              style={{ maxWidth: '250px' }}
             />
             <p className="text-gray-300">
               Empowering women through comprehensive menstrual health education and resources.

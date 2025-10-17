@@ -29,7 +29,8 @@ export default function Navigation() {
                 <img 
                   src="/logo.png" 
                   alt="Mensta Health Logo" 
-                  className="h-12 w-auto"
+                  className="h-14 w-auto object-contain"
+                  style={{ maxWidth: '200px' }}
                 />
               </div>
             </div>
